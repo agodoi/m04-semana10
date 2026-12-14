@@ -49,8 +49,26 @@ Se tudo funcionou nas duas tentativas, escolham uma condição de uso que ainda 
 
 ---
 
-# Conclusão
+# Conclusão | Post-mortem do projeto
 
-Para fechar a discussão, completem a frase com o grupo.
+**Se vocês voltassem à primeira sprint com o que sabem hoje, qual decisão tomariam de outra forma?**
 
-> Quando testamos **_____**, observamos **_____**. Isso afeta o usuário porque **_____**. Nossa prioridade é **_____**. Vamos verificar o resultado repetindo **_____** e observando se **_____**.
+Escolham um episódio do projeto que mereça ser discutido com a turma. Pode ser uma falha que ainda não conseguiram resolver, uma ideia que precisou ser abandonada ou uma decisão que evitou retrabalho.
+
+Reconstruam o que aconteceu. O que vocês esperavam? O que observaram na prática? Qual foi o impacto para o usuário ou para a equipe? Ao discutir as causas, diferenciem o que conseguiram confirmar do que ainda é hipótese. Mantenham o foco nas decisões e nas condições de trabalho, sem procurar culpados.
+
+## Perguntas para orientar a discussão
+
+Escolham as perguntas mais relevantes para o episódio.
+
+* **O que deu certo?** Qual decisão técnica ou prática de trabalho vocês repetiriam? Que resultado justifica essa escolha?
+* **O que não funcionou?** Qual foi o primeiro sinal de que havia um problema? O que dificultou percebê-lo ou resolvê-lo naquela ocasião?
+* **O que vocês fariam melhor?** Que teste, integração ou conversa com o parceiro teria sido mais útil se tivesse acontecido antes?
+* **O que vocês não fariam de novo?** Em que solução o grupo insistiu por tempo demais? Que evidência usariam hoje para decidir quando mudar de abordagem?
+* **O que ficou em aberto?** Que limitação o parceiro precisa conhecer? O que ainda falta testar para entender o impacto dela?
+
+## Discussão com a turma
+
+Ao compartilhar o episódio, expliquem por que a decisão original fazia sentido com as informações disponíveis naquele momento. Quem viveu uma situação parecida em outro grupo pode apresentar a alternativa que adotou e o resultado que obteve.
+
+**Que recomendação vocês dariam a uma equipe que começasse esse mesmo projeto amanhã?** Justifiquem com uma evidência da experiência de vocês.
